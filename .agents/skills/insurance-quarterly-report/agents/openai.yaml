@@ -1,0 +1,6 @@
+interface:
+  display_name: "보험사 분기보고서 입력·보완"
+  short_description: "공시 추출 뒤 원문 대조와 회사별 누락 재점검을 거쳐 엑셀을 보완합니다"
+  default_prompt: "$insurance-quarterly-report 이번 분기 공시 자료로 엑셀을 채우고 원문 검토와 누락 보완까지 완료해줘."
+policy:
+  allow_implicit_invocation: true
